@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Mini Google</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="logo">Mini Google</h1>
+
+<input
+type="text"
+id="searchBox"
+placeholder="Search the web..."
+onkeyup="getSuggestions()"
+/>
+
+<div id="suggestions"></div>
+
+<button onclick="search()">Search</button>
+
+<div class="trending">
+Trending:
+<span onclick="fill('ai')">AI</span>
+<span onclick="fill('technology')">Technology</span>
+<span onclick="fill('news')">News</span>
+<span onclick="fill('sports')">Sports</span>
+</div>
+
+<div id="results"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
